@@ -1,0 +1,2 @@
+-keep class com.assamrealestate.app.** { *; }
+-keepattributes *Annotation*
